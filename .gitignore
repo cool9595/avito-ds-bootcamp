@@ -1,0 +1,14 @@
+avito_data/
+__pycache__/
+*.pyc
+*.pkl
+*.npz
+*.npy
+*.log
+.venv/
+catboost_info/
+avito_work/validation*.csv
+avito_work/review_changes*.csv
+avito_work/answer_v1.csv
+answer_v3.csv
+answer_v4.csv
